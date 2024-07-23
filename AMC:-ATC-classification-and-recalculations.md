@@ -302,6 +302,7 @@ const AwareMappingModel: Codec<AwareMapping> = Schema.object({
     ROA: Schema.nullable(Schema.string),
 });
 
+// atc_ddd_index.json
 const AtcDddIndexDataModel: Codec<AtcDddIndexData> = Schema.object({
     atcs: Schema.array(ATCDataModel),
     ddds: Schema.array(DDDDataModel),
@@ -314,10 +315,13 @@ const AtcDddIndexDataModel: Codec<AtcDddIndexData> = Schema.object({
     units: Schema.array(UnitsDataModel),
 });
 
+// aware_classification.json
 const AwareClassificationDataModel: Codec<AwareClassificationData> = Schema.object({
     classification: Schema.array(AwareClassificationModel),
     atc_awr_mapping: Schema.array(AwareMappingModel),
 });
+
+// am_classification.json
 const AmClassificationDataModel: Codec<AmClassificationData> = Schema.object({
     classification: Schema.array(AmClassificationModel),
     atc_am_mapping: Schema.array(AmMappingModel),
