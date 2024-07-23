@@ -347,4 +347,4 @@ Each time the ATC classification version is changed, the consumption data would 
 2. This will immediately run the recalculation script with the data that is in the datastore inside `glass -> amc-recalculate`
 3. The logs from these recalculations will be available in the logger program
 
-**Note: we also have an option to enabling not only recalculate but also calculate and producing the events if they do not exist**
+**Note: we also have an option to enabling not only recalculate but also calculate and producing the events if they do not exist. Add the flag `--calculate`**
