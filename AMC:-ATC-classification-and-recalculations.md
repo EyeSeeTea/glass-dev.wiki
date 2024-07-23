@@ -333,6 +333,9 @@ const AmClassificationDataModel: Codec<AmClassificationData> = Schema.object({
 Example file: 
 [2024v2.zip](https://github.com/user-attachments/files/16347890/2024v2.zip)
 
+Example of the resulting ATC classification in datastore: 
+[datastore_atc_classification_version.json](https://github.com/user-attachments/files/16349461/datastore_atc_classification_version.json)
+
 # Recalculations
 Each time the ATC classification version is changed, the consumption data would have to be recalculated to update it taking into account this new classification. There are two ways to recalculate consumption data:
 
