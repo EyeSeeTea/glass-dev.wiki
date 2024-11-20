@@ -340,12 +340,13 @@ Example of the resulting ATC classification in datastore:
 Each time the ATC classification version is changed, the consumption data would have to be recalculated to update it taking into account this new classification. There are two ways to recalculate consumption data:
 
 ## Glass Admin App
+On the server a recalculation script is running every night. This script looks in the datastore inside `glass -> amc-recalculate` for the necessary data and if `recalculate` is enabled, it executes the recalculations. For activate recalculate and add all `orgUnitsIds` and `periods` to datastore follow these steps:
 1. Click on RECALCULATE LOGIC button
 2. This will trigger a flag in the datastore in `glass -> amc-recalculate` to recalculate the data at night in the background in all organisation units and all periods
 3. The logs from these recalculations will be available in the logger program
 
 ## Using directly the script in the code
-1. Go to datastore inside `glass -> amc-recalculate`, activate recalculate to `true` and add at least one orgUnitsIds and one period (string[])
+1. Go to datastore inside `glass -> amc-recalculate`, activate recalculate to `true` and add to `orgUnitsIds` and `periods`(`string[]`) the needed data.
 2. Go to code and execute: `yarn start-amc-recalculate --url "http[s]://HOST:PORT" --auth USERNAME:PASSWORD --debug`
 2. This will immediately run the recalculation script with the data that is in the datastore inside `glass -> amc-recalculate`
 3. The logs from these recalculations will be available in the logger program
