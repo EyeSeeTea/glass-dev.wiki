@@ -347,7 +347,7 @@ On the server a recalculation script is running every night. This script looks i
 
 ## Using directly the script in the code
 1. Go to datastore inside `glass -> amc-recalculate`, activate recalculate to `true` and add to `orgUnitsIds` and `periods`(`string[]`) the needed data.
-2. Go to code and execute: `yarn start-amc-recalculate --url "http[s]://HOST:PORT" --auth USERNAME:PASSWORD --debug`
+2. Go to code and execute: `yarn start-amc-recalculate --url "http[s]://HOST:PORT" --auth USERNAME:PASSWORD`
 2. This will immediately run the recalculation script with the data that is in the datastore inside `glass -> amc-recalculate`
 3. The logs from these recalculations will be available in the logger program
 
