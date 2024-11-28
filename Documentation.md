@@ -20,5 +20,5 @@ In AMC:
 - From step 2 to step 3: when click on continue button in step 2 the calculations are run and if these are successful, upload status is changed to VALIDATED.
 - From step 3 to step 4: when click on continue button in step 3 only status can change to COMPLETED if upload is in VALIDATED status, otherwise the upload will remain in IMPORTED status.
 
-
+Also in AMC if the data submission in one country and period has at least one dataset with upload status COMPLETED, VALIDATED or IMPORTED, then upload a new file will be disabled and this message will be shown: "You can upload data from only one file for AMC. Please, delete all COMPLETED, VALIDATED or IMPORTED files to upload a new one."
 
