@@ -193,7 +193,7 @@ Note: this prop is optional. If not set, validation is true</pre>
   </tbody>
 </table>
 
-# AMC
+## AMC
 <table>
   <thead>
     <tr>
@@ -211,36 +211,31 @@ Note: this prop is optional. If not set, validation is true</pre>
         <details>
           <summary>Check all columns</summary>
           <pre>
-COUNTRY
-YEAR
-HCF_ID
-HCF_TYPE
-HOSPITALUNITTYPE
-PATIENT_ID
-AGE
-GENDER
-PATIENTTYPE
-DATEOFHOSPITALISATION_VISIT
-PATIENTCOUNTER
-LABORATORYCODE
-SAMPLE_DATE
-ISOLATEID
-SPECIMEN
-PATHOGEN
-ANTIBIOTIC
-SIR
-REFERENCEGUIDELINESSIR
-DISKLOAD
-RESULTETESTSIGN
-RESULTETESTVALUE
-RESULTETESTSIR
-RESULTZONESIGN
-RESULTZONEVALUE
-RESULTZONESIR
-RESULTMICSIGN
-RESULTMICVALUE
-RESULTMICSIR
-AB_CLASS</pre>
+TEIid
+OrgUnit
+EnrollmentDate(YYYY-MM-DD)
+IncidentDate(YYYY-MM-DD)
+Productname
+Label
+Packagesize
+Strength
+Strengthunit
+Concentrationvolume
+Volume
+ATCCode
+CombinationCode
+Routeofadministration
+Salt
+Isitapaediatricproduct?
+formName
+Ingredients
+Productorigin
+Manufacturercountry
+Marketingauthorizationholder
+Isitagenericproduct?
+Authorizationyear
+Withdrawalyear
+Datastatus</pre>
         </details>
       </td>
       <td>
@@ -252,6 +247,133 @@ where name is the corresponding module
 
 <span style="color:red">⚠️ Note: this prop is optional. If not set, an error is returned</span>
 </pre>
+</td>
+    </tr>
+  </tbody>
+</table>
+
+## EGASP
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Validation</th>
+      <th>Details</th>
+      <th>Configuration</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Uploaded Primary File</td>
+      <td>Header</td>
+      <td>
+        <details>
+          <summary>Check all columns</summary>
+          <pre>
+Eventid
+OrgUnit
+Latitude
+Longitude
+Options
+EGASPdate(YYYY-MM-DD)
+pt_id
+repeat
+egasp_id
+anat
+sex
+giden
+age
+ethnic
+disur
+disvg
+disan
+disns
+disor
+painsex
+painabd
+paintest
+painur
+painrec
+tenesmo
+arbleed
+soart
+sympoth
+symp_spc
+diag
+diag_oth
+trmt1
+trmt1_oth
+trmt2
+trmt2_oth
+trmtout
+fuvis
+toc
+toc2
+toc_spc
+antibiot
+antibiot_spc
+travel
+sexwith
+part_n
+ethnic2
+eth2spc
+vag
+anal1
+anal2
+anal3
+oral1
+oral2
+oral3
+sti
+guld
+gwar
+chla
+hsv
+mgen
+hiv
+lgv
+syph
+trich
+stioth
+stioth_spc
+date_r(YYYY-MM-DD)
+date_gram(YYYY-MM-DD)
+gram
+specqual
+date_cult(YYYY-MM-DD)
+cult
+specqual2
+date_ast(YYYY-MM-DD)
+retest
+date_conf(YYYY-MM-DD)
+azm
+azm_1
+cfm
+cfm_1
+cro
+cro_1
+gen
+gen_1
+cip
+atb_oth
+atb_oth_mic
+atb_oth1
+atb_oth1_mic
+naat_ng
+wgs
+info_other
+record_status</pre>
+        </details>
+      </td>
+      <td>
+<pre>datastore 
+datastore 
+namespace: glass
+key: modules
+prop: dataColumns 
+where name is the corresponding module
+
+Note: Column is required</pre>
 </td>
     </tr>
   </tbody>
