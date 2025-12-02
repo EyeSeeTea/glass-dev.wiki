@@ -22,3 +22,237 @@ In AMC:
 
 Also in AMC if the data submission in one country and period has at least one dataset with upload status COMPLETED, VALIDATED or IMPORTED, then upload a new file will be disabled and this message will be shown: "You can upload data from only one file for AMC. Please, delete all COMPLETED, VALIDATED or IMPORTED files to upload a new one."
 
+
+# Validations Checked
+## AMR
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Validation</th>
+      <th>Details</th>
+      <th>Configuration</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Uploaded Primary File</td>
+      <td>Header</td>
+      <td>
+        <details>
+          <summary>Check all columns</summary>
+          <pre>
+COUNTRY
+YEAR
+SPECIMEN
+PATHOGEN
+GENDER
+ORIGIN
+AGEGROUP
+ANTIBIOTIC
+RESISTANT
+INTERMEDIATE
+NONSUSCEPTIBLE
+SUSCEPTIBLE
+UNKNOWN_NO_AST
+UNKNOWN_NO_BREAKPOINTS
+BATCHID
+          </pre>
+        </details>
+      </td>
+      <td>-</td>
+    </tr>
+  </tbody>
+</table>
+
+## AMR - Individual
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Validation</th>
+      <th>Details</th>
+      <th>Configuration</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Uploaded Primary File</td>
+      <td>Header</td>
+      <td>
+        <details>
+          <summary>Check all columns</summary>
+          <pre>
+COUNTRY
+YEAR
+HCF_ID
+HCF_TYPE
+HOSPITALUNITTYPE
+PATIENT_ID
+AGE
+GENDER
+PATIENTTYPE
+DATEOFHOSPITALISATION_VISIT
+PATIENTCOUNTER
+LABORATORYCODE
+SAMPLE_DATE
+ISOLATEID
+SPECIMEN
+PATHOGEN
+ANTIBIOTIC
+SIR
+REFERENCEGUIDELINESSIR
+DISKLOAD
+RESULTETESTSIGN
+RESULTETESTVALUE
+RESULTETESTSIR
+RESULTZONESIGN
+RESULTZONEVALUE
+RESULTZONESIR
+RESULTMICSIGN
+RESULTMICVALUE
+RESULTMICSIR
+AB_CLASS</pre>
+        </details>
+      </td>
+      <td>
+<pre>datastore 
+namespace: glass
+key: modules
+prop: customDataColumns 
+where name is the corresponding module
+
+Note: this prop is optional. If not set, validation is true</pre>
+</td>
+    </tr>
+  </tbody>
+</table>
+
+## AMR - Fungal
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Validation</th>
+      <th>Details</th>
+      <th>Configuration</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Uploaded Primary File</td>
+      <td>Header</td>
+      <td>
+        <details>
+          <summary>Check all columns</summary>
+          <pre>
+COUNTRY
+YEAR
+HCF_ID
+HCF_TYPE
+HOSPITALUNITTYPE
+PATIENT_ID
+AGE
+GENDER
+PATIENTTYPE
+DATEOFHOSPITALISATION_VISIT
+PATIENTCOUNTER
+LABORATORYCODE
+SAMPLE_DATE
+ISOLATEID
+SPECIMEN
+PATHOGEN
+ANTIBIOTIC
+SIR
+REFERENCEGUIDELINESSIR
+DISKLOAD
+RESULTETESTSIGN
+RESULTETESTVALUE
+RESULTETESTSIR
+RESULTZONESIGN
+RESULTZONEVALUE
+RESULTZONESIR
+RESULTMICSIGN
+RESULTMICVALUE
+RESULTMICSIR
+AST_METHOD
+IDENT_METHOD
+PERFORMED_TEST</pre>
+        </details>
+      </td>
+      <td>
+<pre>datastore 
+namespace: glass
+key: modules
+prop: customDataColumns 
+where name is the corresponding module
+
+Note: this prop is optional. If not set, validation is true</pre>
+</td>
+    </tr>
+  </tbody>
+</table>
+
+# AMC
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Validation</th>
+      <th>Details</th>
+      <th>Configuration</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Uploaded Primary File</td>
+      <td>Header</td>
+      <td>
+        <details>
+          <summary>Check all columns</summary>
+          <pre>
+COUNTRY
+YEAR
+HCF_ID
+HCF_TYPE
+HOSPITALUNITTYPE
+PATIENT_ID
+AGE
+GENDER
+PATIENTTYPE
+DATEOFHOSPITALISATION_VISIT
+PATIENTCOUNTER
+LABORATORYCODE
+SAMPLE_DATE
+ISOLATEID
+SPECIMEN
+PATHOGEN
+ANTIBIOTIC
+SIR
+REFERENCEGUIDELINESSIR
+DISKLOAD
+RESULTETESTSIGN
+RESULTETESTVALUE
+RESULTETESTSIR
+RESULTZONESIGN
+RESULTZONEVALUE
+RESULTZONESIR
+RESULTMICSIGN
+RESULTMICVALUE
+RESULTMICSIR
+AB_CLASS</pre>
+        </details>
+      </td>
+      <td>
+<pre>datastore 
+namespace: glass
+key: modules
+prop: teiColumns 
+where name is the corresponding module
+
+<span style="color:red">⚠️ Note: this prop is optional. If not set, an error is returned</span>
+</pre>
+</td>
+    </tr>
+  </tbody>
+</table>
