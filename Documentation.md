@@ -209,9 +209,8 @@ Note: this prop is optional. If not set, validation is true</pre>
       <td>Header</td>
       <td>
         <details>
-          <summary>Check all columns</summary>
-          <pre>
-TEIid
+          <summary>1st sheet: check all columns</summary>
+          <pre>TEIid
 OrgUnit
 EnrollmentDate(YYYY-MM-DD)
 IncidentDate(YYYY-MM-DD)
@@ -237,15 +236,33 @@ Authorizationyear
 Withdrawalyear
 Datastatus</pre>
         </details>
+
+<details>
+          <summary>2nd sheet: check all columns</summary>
+          <pre>Eventid
+TEIId
+Options
+Date(YYYY-MM-DD)
+packages_manual
+data_status_manual
+health_sector_manual
+health_level_manual</pre>
+        </details>
       </td>
       <td>
 <pre>datastore 
 namespace: glass
 key: modules
-prop: teiColumns 
 where name is the corresponding module
 
-<span style="color:red">⚠️ Note: this prop is optional. If not set, an error is returned</span>
+1st Sheet
+prop: teiColumns 
+
+2nd Sheet
+prop: dataColumns
+
+Note: dataColumns is required.
+<span style="color:red">⚠️ teiColumns prop is optional. If not set, an error is returned</span>
 </pre>
 </td>
     </tr>
